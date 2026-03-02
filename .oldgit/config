@@ -6,7 +6,7 @@
 	symlinks = false
 	ignorecase = true
 [remote "origin"]
-	url = https://github.com/geoffreylgv/mvp-assignment-dynamic/
+	url = https://bitbucket.org/dynamic_tech_blockchain/dapp/src/main/
 	fetch = +refs/heads/*:refs/remotes/origin/*
 [branch "main"]
 	remote = origin
